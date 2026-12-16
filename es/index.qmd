@@ -23,7 +23,7 @@ page-layout: full
 :::
 
 ::: {.g-col-12 .g-col-md-8}
-
+holi
 Trabajo en el MNCN-CSIC como ayudante de investigación desde 2018 y colaboro nacional e internacionalmente junto a investigadores
 
 de la UAM el desarrollo de la principal base de datos de briófitos de la península Ibérica y co-coordino el [Grupo Ecoinformática de la AEET](https://www.aeet.org/es/gruposdetrabajo/ecoinformatica.html).
