@@ -1,0 +1,212 @@
+[
+  {
+    "objectID": "es/contacto.html",
+    "href": "es/contacto.html",
+    "title": "Contacto",
+    "section": "",
+    "text": "📧 cristinaronquillo@mncn.csic.es\n🏢 Mi perfil en MNCN-CSIC\n🔗 Google Scholar\n🔗 GitHub\n💼 LinkedIn\n🔗 ORCID"
+  },
+  {
+    "objectID": "es/investigación.html",
+    "href": "es/investigación.html",
+    "title": "Ayudante de Investigación",
+    "section": "",
+    "text": "Estudio cómo los sesgos, la calidad y la incertidumbre de los registros de especies condicionan lo que sabemos sobre su distribución, nicho y conocimiento.\n17 artículos publicados en revistas indexadas · 19 contribuciones en congresos internacionales · 5 comunicaciones orales nacionales"
+  },
+  {
+    "objectID": "es/investigación.html#resumen",
+    "href": "es/investigación.html#resumen",
+    "title": "Técnico de investigación",
+    "section": "",
+    "text": "Breve descripción de tu perfil de laboratorio."
+  },
+  {
+    "objectID": "es/investigación.html#técnicas",
+    "href": "es/investigación.html#técnicas",
+    "title": "Técnico de investigación",
+    "section": "Técnicas",
+    "text": "Técnicas\n\nPCR / qPCR\nCultivo celular\nCromatografía\nGestión de muestras y trazabilidad"
+  },
+  {
+    "objectID": "es/investigación.html#ejemplo-tabla-de-técnicas",
+    "href": "es/investigación.html#ejemplo-tabla-de-técnicas",
+    "title": "Técnico de investigación",
+    "section": "Ejemplo: tabla de técnicas",
+    "text": "Ejemplo: tabla de técnicas\n\n\n\n\n\nTécnica\nAños de experiencia\n\n\n\n\nqPCR\n4\n\n\nHPLC\n3\n\n\nCultivo celular\n5"
+  },
+  {
+    "objectID": "es/investigación.html#publicaciones-y-colaboraciones",
+    "href": "es/investigación.html#publicaciones-y-colaboraciones",
+    "title": "Técnico de investigación",
+    "section": "Publicaciones y colaboraciones",
+    "text": "Publicaciones y colaboraciones\n\nAutor et al. (2025). Título. Revista."
+  },
+  {
+    "objectID": "es/datos.html",
+    "href": "es/datos.html",
+    "title": "Ciencia de datos",
+    "section": "",
+    "text": "Gestiono el ciclo completo del dato de biodiversidad, desde su generación hasta su publicación en abierto, siguiendo los principios FAIR (localizable, accesible, interoperable y reutilizable)."
+  },
+  {
+    "objectID": "es/datos.html#resumen",
+    "href": "es/datos.html#resumen",
+    "title": "Científica de datos",
+    "section": "",
+    "text": "Breve descripción de tu perfil analítico."
+  },
+  {
+    "objectID": "es/datos.html#habilidades",
+    "href": "es/datos.html#habilidades",
+    "title": "Científica de datos",
+    "section": "Habilidades",
+    "text": "Habilidades\n\nLenguajes: R, Python, SQL\nModelización: regresión, series temporales, ML\nHerramientas: tidyverse, Quarto, Git, Shiny"
+  },
+  {
+    "objectID": "es/datos.html#ejemplo-de-análisis",
+    "href": "es/datos.html#ejemplo-de-análisis",
+    "title": "Científica de datos",
+    "section": "Ejemplo de análisis",
+    "text": "Ejemplo de análisis\n\n\nCódigo\nlibrary(ggplot2)\nggplot(mtcars, aes(wt, mpg)) +\n  geom_point(colour = \"#2c7fb8\", size = 3) +\n  geom_smooth(method = \"lm\", se = FALSE, colour = \"grey30\") +\n  labs(x = \"Peso (1000 lbs)\", y = \"Millas por galón\") +\n  theme_minimal()\n\n\n\n\n\n\n\n\nFigura 1: Peso frente a consumo"
+  },
+  {
+    "objectID": "es/datos.html#proyectos",
+    "href": "es/datos.html#proyectos",
+    "title": "Científica de datos",
+    "section": "Proyectos",
+    "text": "Proyectos\n\nProyecto 1: descripción."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n\nCode\n1 + 1\n\n\n[1] 2"
+  },
+  {
+    "objectID": "es/index.html",
+    "href": "es/index.html",
+    "title": "Cristina Ronquillo",
+    "section": "",
+    "text": "Trabajo en el MNCN-CSIC como ayudante de investigación desde 2018 y colaboro nacional e internacionalmente junto a investigadores\nde la UAM el desarrollo de la principal base de datos de briófitos de la península Ibérica y co-coordino el Grupo Ecoinformática de la AEET."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Cristina Ronquillo",
+    "section": "",
+    "text": "Español · English"
+  },
+  {
+    "objectID": "es/index.html#mis-dos-perfiles",
+    "href": "es/index.html#mis-dos-perfiles",
+    "title": "Cristina Ronquillo",
+    "section": "Mis dos perfiles",
+    "text": "Mis dos perfiles\n\n\nCientífica de datos\nGestión FAIR, flujos de trabajo en R, aplicaciones web y análisis espacial.\nVer perfil de datos\n\n\nPersonal de investigación\nSesgos, calidad e incertidumbre en los registros de distribución de especies.\nVer perfil investigador"
+  },
+  {
+    "objectID": "es/index.html#trayectoria",
+    "href": "es/index.html#trayectoria",
+    "title": "Cristina Ronquillo",
+    "section": "Trayectoria",
+    "text": "Trayectoria\n\n\n\n\n\n\n\nPeriodo\nHito\n\n\n\n\n2021 – actualidad\nAyudante de investigación en el MNCN-CSIC (proyecto NICED y BEECON)\n\n\n2022 – 2025\nDoctorado, URJC (sobresaliente cum laude)\n\n\n2020 – 2021\nAyudante de investigación en la Universidad de Alcalá y el MNCN-CSIC (proyecto TAXON-TIME)\n\n\n2018 – 2020\nAyudante de investigación en el MNCN-CSIC (proyecto UNITED)\n\n\n2018\nAnalista de Datos BIG DATA Cloudera\n\n\n2013 – 2015\nMáster en Ecología, UAM-UCM\n\n\n2009 – 2013\nGrado en Biología, URJC"
+  },
+  {
+    "objectID": "es/datos.html#qué-hago",
+    "href": "es/datos.html#qué-hago",
+    "title": "Ciencia de datos",
+    "section": "Qué hago",
+    "text": "Qué hago\n\nGestión del dato: centralización, homogeneización, metadatos, copias de seguridad y publicación en repositorios.\nCalidad y reutilización: compilación, limpieza y validación de datos de fuentes como GBIF.\nFormación: interoperabilidad y documentación para personal investigador y técnico."
+  },
+  {
+    "objectID": "es/datos.html#herramientas",
+    "href": "es/datos.html#herramientas",
+    "title": "Ciencia de datos",
+    "section": "Herramientas",
+    "text": "Herramientas\n\n\n\n\n\n\n\nÁrea\nTecnologías\n\n\n\n\nProgramación\nR (Shiny, Quarto, R Markdown, librerías), Python (Jupyter)\n\n\nDatos\nSQL (MySQL), Big Data (Cloudera)\n\n\nEspacial y visualización\nQGIS, ArcGIS, DIVA-GIS, Tableau\n\n\nControl de versiones\nGitHub"
+  },
+  {
+    "objectID": "es/datos.html#proyecto-destacado-occur",
+    "href": "es/datos.html#proyecto-destacado-occur",
+    "title": "Ciencia de datos",
+    "section": "Proyecto destacado: OCCUR",
+    "text": "Proyecto destacado: OCCUR\nAplicación Shiny que guía la depuración de registros de presencia de especies. Artículo en Methods in Ecology and Evolution."
+  },
+  {
+    "objectID": "es/datos.html#datos-publicados-en-abierto",
+    "href": "es/datos.html#datos-publicados-en-abierto",
+    "title": "Ciencia de datos",
+    "section": "Datos publicados en abierto",
+    "text": "Datos publicados en abierto\n\nIberBryo: registros de musgos ibéricos.\ntempNorthBryo: musgos de la región templada del hemisferio norte."
+  },
+  {
+    "objectID": "es/datos.html#formación-especializada",
+    "href": "es/datos.html#formación-especializada",
+    "title": "Ciencia de datos",
+    "section": "Formación especializada",
+    "text": "Formación especializada\nAnalista de Datos Big Data Cloudera, Programación Python y MySQL."
+  },
+  {
+    "objectID": "es/investigación.html#publicaciones-destacadas",
+    "href": "es/investigación.html#publicaciones-destacadas",
+    "title": "Ayudante de Investigación",
+    "section": "Publicaciones destacadas",
+    "text": "Publicaciones destacadas\n\nRonquillo et al. (2026). Data curation on species occurrence records placed in unrecognized distributions shapes our understanding of plant bioclimatic niche. Biodiversity Informatics (aceptado).\nFrateles et al. (2026). Scrutinizing the Wallacean shortfall. Ecography. DOI\nPertierra et al. (2025). Advances and shortfalls in knowledge of Antarctic terrestrial and freshwater biodiversity. Science. DOI\nRonquillo et al. (2024). OCCUR Shiny application. Methods in Ecology and Evolution. DOI\nRonquillo et al. (2023). Exploring the impact of data curation criteria on the observed geographical distribution of mosses. Ecology and Evolution. DOI\nMolina-Venegas et al. (2021). Maximum levels of global phylogenetic diversity efficiently capture plant services for humankind. Nature Ecology & Evolution. DOI"
+  },
+  {
+    "objectID": "es/investigación.html#proyectos",
+    "href": "es/investigación.html#proyectos",
+    "title": "Ayudante de Investigación",
+    "section": "Proyectos",
+    "text": "Proyectos\n\nBEECON y NICED: nicho, coexistencia y distribución.\nSCENIC: dinámicas de nicho e interacciones, con trabajo de campo y experimentos en cámaras climáticas.\nUNITED, TAXON-TIME y Etnobotánica, filogenias y macroecología."
+  },
+  {
+    "objectID": "es/investigación.html#docencia-y-divulgación",
+    "href": "es/investigación.html#docencia-y-divulgación",
+    "title": "Ayudante de Investigación",
+    "section": "Docencia y divulgación",
+    "text": "Docencia y divulgación\n\nTres ediciones del taller de GBIF.ES sobre calidad de datos de biodiversidad (2024–2026).\nCurso ‘Introdución al análisis espacial en ciencias naturales’ del Gabinete de Formación del CSIC y tres ediciones de las jornadas de Biogeografía Informática del MNCN.\nCharla inaugural del Máster de Biodiversidad de la UAM (2025–26).\nCo-tutorías de estancias y prácticas, y revisión de artículos científicos."
+  },
+  {
+    "objectID": "es/investigación.html#reconocimientos",
+    "href": "es/investigación.html#reconocimientos",
+    "title": "Ayudante de Investigación",
+    "section": "Reconocimientos",
+    "text": "Reconocimientos\nPremio a la mejor comunicación, IV Jornadas Científicas del MNCN (2020)."
+  },
+  {
+    "objectID": "es/investigacion.html",
+    "href": "es/investigacion.html",
+    "title": "Ayudante de Investigación",
+    "section": "",
+    "text": "Estudio cómo los sesgos, la calidad y la incertidumbre de los registros de especies condicionan lo que sabemos sobre su distribución, nicho y conocimiento.\n17 artículos publicados en revistas indexadas · 19 contribuciones en congresos internacionales · 5 comunicaciones orales nacionales"
+  },
+  {
+    "objectID": "es/investigacion.html#publicaciones-destacadas",
+    "href": "es/investigacion.html#publicaciones-destacadas",
+    "title": "Ayudante de Investigación",
+    "section": "Publicaciones destacadas",
+    "text": "Publicaciones destacadas\n\nRonquillo et al. (2026). Data curation on species occurrence records placed in unrecognized distributions shapes our understanding of plant bioclimatic niche. Biodiversity Informatics (aceptado).\nFrateles et al. (2026). Scrutinizing the Wallacean shortfall. Ecography. DOI\nPertierra et al. (2025). Advances and shortfalls in knowledge of Antarctic terrestrial and freshwater biodiversity. Science. DOI\nRonquillo et al. (2024). OCCUR Shiny application. Methods in Ecology and Evolution. DOI\nRonquillo et al. (2023). Exploring the impact of data curation criteria on the observed geographical distribution of mosses. Ecology and Evolution. DOI\nMolina-Venegas et al. (2021). Maximum levels of global phylogenetic diversity efficiently capture plant services for humankind. Nature Ecology & Evolution. DOI"
+  },
+  {
+    "objectID": "es/investigacion.html#proyectos",
+    "href": "es/investigacion.html#proyectos",
+    "title": "Ayudante de Investigación",
+    "section": "Proyectos",
+    "text": "Proyectos\n\nBEECON y NICED: nicho, coexistencia y distribución.\nSCENIC: dinámicas de nicho e interacciones, con trabajo de campo y experimentos en cámaras climáticas.\nUNITED, TAXON-TIME y Etnobotánica, filogenias y macroecología."
+  },
+  {
+    "objectID": "es/investigacion.html#docencia-y-divulgación",
+    "href": "es/investigacion.html#docencia-y-divulgación",
+    "title": "Ayudante de Investigación",
+    "section": "Docencia y divulgación",
+    "text": "Docencia y divulgación\n\nTres ediciones del taller de GBIF.ES sobre calidad de datos de biodiversidad (2024–2026).\nCurso ‘Introdución al análisis espacial en ciencias naturales’ del Gabinete de Formación del CSIC y tres ediciones de las jornadas de Biogeografía Informática del MNCN.\nCharla inaugural del Máster de Biodiversidad de la UAM (2025–26).\nCo-tutorías de estancias y prácticas, y revisión de artículos científicos."
+  },
+  {
+    "objectID": "es/investigacion.html#reconocimientos",
+    "href": "es/investigacion.html#reconocimientos",
+    "title": "Ayudante de Investigación",
+    "section": "Reconocimientos",
+    "text": "Reconocimientos\nPremio a la mejor comunicación, IV Jornadas Científicas del MNCN (2020)."
+  }
+]

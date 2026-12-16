@@ -1,0 +1,17 @@
+{
+  "hash": "888c6231274471518da8deffb5b3c5de",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Científica de datos\"\n---\n\n## Resumen\nBreve descripción de tu perfil analítico.\n\n## Habilidades\n- **Lenguajes:** R, Python, SQL\n- **Modelización:** regresión, series temporales, ML\n- **Herramientas:** tidyverse, Quarto, Git, Shiny\n\n## Ejemplo de análisis\n\n\n::: {.cell}\n\n```{.r .cell-code}\nlibrary(ggplot2)\nggplot(mtcars, aes(wt, mpg)) +\n  geom_point(colour = \"#2c7fb8\", size = 3) +\n  geom_smooth(method = \"lm\", se = FALSE, colour = \"grey30\") +\n  labs(x = \"Peso (1000 lbs)\", y = \"Millas por galón\") +\n  theme_minimal()\n```\n\n::: {.cell-output-display}\n![Peso frente a consumo](datos_files/figure-html/fig-datos-1.png){#fig-datos width=672}\n:::\n:::\n\n\n## Proyectos\n- [Proyecto 1](https://github.com/TU_USUARIO/proyecto1): descripción.\n",
+    "supporting": [
+      "datos_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

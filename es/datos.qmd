@@ -1,0 +1,33 @@
+---
+title: "Ciencia de datos"
+---
+
+Gestiono el ciclo completo del dato de biodiversidad, desde su generación hasta su publicación en abierto, siguiendo los principios FAIR (localizable, accesible, interoperable y reutilizable).
+
+## Qué hago
+
+- **Gestión del dato:** centralización, homogeneización, metadatos, copias de seguridad y publicación en repositorios.
+- **Calidad y reutilización:** compilación, limpieza y validación de datos de fuentes como GBIF.
+- **Formación:** interoperabilidad y documentación para personal investigador y técnico.
+
+## Herramientas
+
+| Área | Tecnologías |
+|:-----------------------------------|:-----------------------------------|
+| Programación | R (Shiny, Quarto, R Markdown, librerías), Python (Jupyter) |
+| Datos | SQL (MySQL), Big Data (Cloudera) |
+| Espacial y visualización | QGIS, ArcGIS, DIVA-GIS, Tableau |
+| Control de versiones | GitHub |
+
+## Proyecto destacado: OCCUR
+
+Aplicación Shiny que guía la depuración de registros de presencia de especies. [Artículo en *Methods in Ecology and Evolution*](https://doi.org/10.1111/2041-210X.14271).
+
+## Datos publicados en abierto
+
+- [IberBryo](https://doi.org/10.20350/digitalCSIC/12494): registros de musgos ibéricos.
+- [tempNorthBryo](https://doi.org/10.20350/digitalCSIC/14794): musgos de la región templada del hemisferio norte.
+
+## Formación especializada
+
+Analista de Datos Big Data Cloudera, Programación Python y MySQL.

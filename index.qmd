@@ -1,0 +1,14 @@
+---
+title: "Cristina Ronquillo"
+
+format:
+  html:
+    include-in-header:
+      text: |
+        <script>
+          const lang = (navigator.language || "es").toLowerCase().startsWith("es") ? "es" : "en";
+          window.location.replace(lang + "/index.html");
+        </script>
+---
+
+[Español](es/index.html) · [English](en/index.html)

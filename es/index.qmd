@@ -1,0 +1,59 @@
+---
+title: "Cristina Ronquillo"
+toc: false
+page-layout: full
+---
+
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4}
+**Científica de datos en ecología · Doctora en Conservación de Recursos Naturales**
+
+![](images/yo.jpg){width="50%"}
+
+![](images/wordcloud.png){width="50%"}
+
+* 📧 [cristinaronquillo@mncn.csic.es](mailto:cristinaronquillo@mncn.csic.es)
+* 🏢 [Mi perfil en MNCN-CSIC](https://www.mncn.csic.es/es/quienes_somos/ronquillo-ferrero-cristina)
+* 🔗 [Google Scholar](https://scholar.google.com/citations?user=8mWTVA8AAAAJ&hl=es)
+* 🔗 [GitHub](https://github.com/cRonFer)
+* 💼 [LinkedIn](https://www.linkedin.com/in/CristinaRonquilloFerrero)
+* 🔗 [ORCID](https://orcid.org/0000-0001-5945-5147)
+:::
+
+::: {.g-col-12 .g-col-md-8}
+
+Trabajo en el MNCN-CSIC como ayudante de investigación desde 2018 y colaboro nacional e internacionalmente junto a investigadores
+
+de la UAM el desarrollo de la principal base de datos de briófitos de la península Ibérica y co-coordino el [Grupo Ecoinformática de la AEET](https://www.aeet.org/es/gruposdetrabajo/ecoinformatica.html).
+:::
+
+::: {.g-col-12 .g-col-md-4}
+## Mis dos perfiles
+
+### Científica de datos
+
+Gestión FAIR, flujos de trabajo en R, aplicaciones web y análisis espacial.
+
+[Ver perfil de datos](datos.qmd){.btn .btn-primary}
+
+### Personal de investigación
+
+Sesgos, calidad e incertidumbre en los registros de distribución de especies.
+
+[Ver perfil investigador](investigacion.qmd){.btn .btn-primary}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+## Trayectoria
+
+- **2021 – actualidad:** ayudante de investigación, MNCN-CSIC
+- **2022 – 2025:** doctorado, URJC (sobresaliente *cum laude*)
+- **2020 – 2021:** Universidad de Alcalá y MNCN-CSIC (TAXON-TIME)
+- **2018 – 2020:** MNCN-CSIC (proyecto UNITED)
+- **2013 – 2015:** máster en Ecología, UAM-UCM
+- **2009 – 2013:** grado en Biología, URJC
+:::
+
+:::

@@ -1,0 +1,4 @@
+lang: en
+format:
+  html:
+    include-before-body: ../_includes/nav-en.html

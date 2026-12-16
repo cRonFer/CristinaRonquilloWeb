@@ -1,0 +1,15 @@
+{
+  "hash": "942d5f664660b7a32190afe04a179a4f",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Técnico de investigación\"\n---\n\n## Resumen\nBreve descripción de tu perfil de laboratorio.\n\n## Técnicas\n- PCR / qPCR\n- Cultivo celular\n- Cromatografía\n- Gestión de muestras y trazabilidad\n\n## Ejemplo: tabla de técnicas\n\n\n::: {.cell}\n::: {.cell-output-display}\n\n\n|Técnica         | Años de experiencia|\n|:---------------|-------------------:|\n|qPCR            |                   4|\n|HPLC            |                   3|\n|Cultivo celular |                   5|\n\n\n:::\n:::\n\n\n## Publicaciones y colaboraciones\n- Autor et al. (2025). *Título*. Revista.",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
