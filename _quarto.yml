@@ -12,17 +12,15 @@ website:
         text: Ciencia de datos
       - href: es/investigacion.qmd
         text: Investigación
+      - href: es/contacto.qmd
+        text: Contacto
 
 lang: es
 
 format:
   html:
     theme:
-      light: [flatly, styles.scss]
-      dark: [darkly, styles.scss]
+      light: flatly
+      dark: darkly
     toc: true
     code-fold: true
-
-execute:
-  freeze: auto   # solo re-ejecuta el código R de lo que cambió
-

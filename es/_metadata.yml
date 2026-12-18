@@ -1,4 +1,6 @@
 lang: es
 format:
   html:
-    include-before-body: ../_includes/nav-es.html
+    theme:
+      light: flatly
+      dark: darkly

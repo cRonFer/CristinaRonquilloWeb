@@ -1,8 +1,8 @@
 ---
-title: "Contacto"
+title: "Contacto y perfiles públicos"
 ---
 
-- 📧 cristinaronquillo\@mncn.csic.es
+- 📧 [cristinaronquillo\@mncn.csic.es](mailto:cristinaronquillo@mncn.csic.es)
 - 🏢 [Mi perfil en MNCN-CSIC](https://www.mncn.csic.es/es/quienes_somos/ronquillo-ferrero-cristina)
 - 🔗 [Google Scholar](https://scholar.google.com/citations?user=8mWTVA8AAAAJ&hl=es)
 - 🔗 [GitHub](https://github.com/cRonFer)

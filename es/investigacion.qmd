@@ -2,14 +2,23 @@
 title: "Ayudante de Investigación"
 ---
 
-Estudio cómo los sesgos, la calidad y la incertidumbre de los registros de especies condicionan lo que sabemos sobre su distribución, nicho y conocimiento.
+## Qué hago
+
+Estudio cómo los sesgos, la calidad y la incertidumbre de los registros de especies condicionan lo que sabemos sobre sus patrones ecológicos y conocimiento.
 
 **17 artículos publicados** en revistas indexadas · **19 contribuciones** en congresos internacionales · **5 comunicaciones orales** nacionales
 
+Colaboración en tareas intensivas de trabajo de campo y experimentos en cámaras climáticas con briófitos y helechos.
+
+**Trabajos actuales:** 
+
+- Creación y coordinación de **IberBryo** (Base de Datos de briófitos de la península Ibérica en colaboración con investigadores de la Sociedad Española de Briología y la Universidad Autónoma de Madrid).
+- Desarrollo de un **paquete de R** que permita el análisis de la cobertura de información y sesgos de los registros de biodiversidad,
+- Tareas de **armonización taxonómica** a gran escala y desarrollo de métricas y validaciones para resolverlas.
+
 ## Publicaciones destacadas
 
-- Ronquillo et al. (2026). Data curation on species occurrence records placed in unrecognized distributions shapes our understanding of plant bioclimatic niche. *Biodiversity Informatics* (aceptado).
-- Frateles et al. (2026). Scrutinizing the Wallacean shortfall. *Ecography*. [DOI](https://doi.org/10.1002/ecog.08589)
+- Ronquillo et al. (2026). Data curation on species occurrence records placed in unrecognized distributions shapes our understanding of plant bioclimatic niche. *Biodiversity Informatics*. [DOI](https://doi.org/10.17161/bi.v20i2.24925)
 - Pertierra et al. (2025). Advances and shortfalls in knowledge of Antarctic terrestrial and freshwater biodiversity. *Science*. [DOI](https://doi.org/10.1126/science.adk2118)
 - Ronquillo et al. (2024). OCCUR Shiny application. *Methods in Ecology and Evolution*. [DOI](https://doi.org/10.1111/2041-210X.14271)
 - Ronquillo et al. (2023). Exploring the impact of data curation criteria on the observed geographical distribution of mosses. *Ecology and Evolution*. [DOI](https://doi.org/10.1002/ece3.10786)
@@ -17,16 +26,24 @@ Estudio cómo los sesgos, la calidad y la incertidumbre de los registros de espe
 
 ## Proyectos
 
-- **BEECON** y **NICED:** nicho, coexistencia y distribución.
-- **SCENIC:** dinámicas de nicho e interacciones, con trabajo de campo y experimentos en cámaras climáticas.
-- **UNITED**, **TAXON-TIME** y **Etnobotánica, filogenias y macroecología**.
+- **BEECON**
+
+- **NICED:** Integrating ecological, evolutionary and biogeographical perspectives on the interplay between niche, coexistence and distribution (PID2022-140985NB-C21).
+
+- **SCENIC:** Escalando los efectos de las dinámicas de nicho e interacciones en las consecuencias ecológicas y evolutivas de la coexistencia (PID2019-106840GB-C21).
+
+
+- **UNITED:** Unificando nichos, interacciones y distribuciones: Un entorno teórico común para dinámica de rangos geográficos y coexistencia local (CGL2016-78070-P).
+
+- **TAXON-TIME** y **Etnobotánica, filogenias y macroecología**.
 
 ## Docencia y divulgación
 
 - Tres ediciones del [taller de GBIF.ES](https://gbif.es/talleres/iii-taller-gbif-es-de-mejora-de-calidad-de-datos-de-biodiversidad/) sobre calidad de datos de biodiversidad (2024–2026).
 - Curso 'Introdución al análisis espacial en ciencias naturales' del Gabinete de Formación del CSIC y tres ediciones de las jornadas de Biogeografía Informática del MNCN.
 - Charla inaugural del Máster de Biodiversidad de la UAM (2025–26).
-- Co-tutorías de estancias y prácticas, y revisión de artículos científicos.
+- Co-tutorías de estancias y prácticas.
+- Organización de las II Jornadas de Ecoinformática (Octubre 2026) del Grupo de Ecoinformática de la AEET.
 
 ## Reconocimientos
 

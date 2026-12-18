@@ -4,29 +4,17 @@ toc: false
 page-layout: full
 ---
 
-
-::: {.grid}
-
+:::::: grid
 ::: {.g-col-12 .g-col-md-4}
 **Científica de datos en ecología · Doctora en Conservación de Recursos Naturales**
 
 ![](images/yo.jpg){width="50%"}
 
-![](images/wordcloud.png){width="50%"}
+Soy **ecóloga** enfocada en la ecoinformática y la ciencia de datos aplicada a la biodiversidad. También desarrollo trabajos centrados en los Sistemas de Información Geográfica.
 
-* 📧 [cristinaronquillo@mncn.csic.es](mailto:cristinaronquillo@mncn.csic.es)
-* 🏢 [Mi perfil en MNCN-CSIC](https://www.mncn.csic.es/es/quienes_somos/ronquillo-ferrero-cristina)
-* 🔗 [Google Scholar](https://scholar.google.com/citations?user=8mWTVA8AAAAJ&hl=es)
-* 🔗 [GitHub](https://github.com/cRonFer)
-* 💼 [LinkedIn](https://www.linkedin.com/in/CristinaRonquilloFerrero)
-* 🔗 [ORCID](https://orcid.org/0000-0001-5945-5147)
-:::
+Trabajo en el departamento de **Biogeografía y Cambio Global** en el **MNCN-CSIC** como ayudante de investigación desde 2018 colaborando con múltiples equipos de investigación nacional (Universidad Autónoma de Madrid) e internacionalmente (Universidad Nacional de México - UNAM, Federal University of Goiás - UFG, Federal University of Alagoas - UFAL).
 
-::: {.g-col-12 .g-col-md-8}
-holi
-Trabajo en el MNCN-CSIC como ayudante de investigación desde 2018 y colaboro nacional e internacionalmente junto a investigadores
-
-de la UAM el desarrollo de la principal base de datos de briófitos de la península Ibérica y co-coordino el [Grupo Ecoinformática de la AEET](https://www.aeet.org/es/gruposdetrabajo/ecoinformatica.html).
+Soy co-coordinadora del [Grupo Ecoinformática de la AEET](https://www.aeet.org/es/gruposdetrabajo/ecoinformatica.html).
 :::
 
 ::: {.g-col-12 .g-col-md-4}
@@ -36,13 +24,19 @@ de la UAM el desarrollo de la principal base de datos de briófitos de la penín
 
 Gestión FAIR, flujos de trabajo en R, aplicaciones web y análisis espacial.
 
-[Ver perfil de datos](datos.qmd){.btn .btn-primary}
+[Ver perfil](datos.qmd){.btn .btn-primary}
 
 ### Personal de investigación
 
+Macroecología y patrones de biodiversidad.
+
 Sesgos, calidad e incertidumbre en los registros de distribución de especies.
 
-[Ver perfil investigador](investigacion.qmd){.btn .btn-primary}
+[Ver perfil](investigacion.qmd){.btn .btn-primary}
+
+### Contacto y perfiles
+
+[Ver](contacto.qmd){.btn .btn-primary}
 :::
 
 ::: {.g-col-12 .g-col-md-4}
@@ -50,10 +44,10 @@ Sesgos, calidad e incertidumbre en los registros de distribución de especies.
 
 - **2021 – actualidad:** ayudante de investigación, MNCN-CSIC
 - **2022 – 2025:** doctorado, URJC (sobresaliente *cum laude*)
-- **2020 – 2021:** Universidad de Alcalá y MNCN-CSIC (TAXON-TIME)
-- **2018 – 2020:** MNCN-CSIC (proyecto UNITED)
+- **2020 – 2021:** ayudante de investigación, Universidad de Alcalá y MNCN-CSIC
+- **2018 – 2020:** ayudante de investigación, MNCN-CSIC (proyecto UNITED)
+- **2018:** analista de datos BIG DATA Cloudera
 - **2013 – 2015:** máster en Ecología, UAM-UCM
 - **2009 – 2013:** grado en Biología, URJC
 :::
-
-:::
+::::::

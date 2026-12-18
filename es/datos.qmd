@@ -19,11 +19,11 @@ Gestiono el ciclo completo del dato de biodiversidad, desde su generación hasta
 | Espacial y visualización | QGIS, ArcGIS, DIVA-GIS, Tableau |
 | Control de versiones | GitHub |
 
-## Proyecto destacado: OCCUR
+## Proyecto destacado: [OCCUR](https://ecoinformatic.shinyapps.io/OCCUR/)
 
-Aplicación Shiny que guía la depuración de registros de presencia de especies. [Artículo en *Methods in Ecology and Evolution*](https://doi.org/10.1111/2041-210X.14271).
+Aplicación Shiny que guía en la validación y filtrado de registros de presencia de especies. [Artículo en *Methods in Ecology and Evolution*](https://doi.org/10.1111/2041-210X.14271).
 
-## Datos publicados en abierto
+## Ejemplos de datos publicados en abierto
 
 - [IberBryo](https://doi.org/10.20350/digitalCSIC/12494): registros de musgos ibéricos.
 - [tempNorthBryo](https://doi.org/10.20350/digitalCSIC/14794): musgos de la región templada del hemisferio norte.
