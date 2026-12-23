@@ -1,0 +1,93 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Código\n1 + 1\n\n\n[1] 2"
+  },
+  {
+    "objectID": "es/contacto.html",
+    "href": "es/contacto.html",
+    "title": "Contacto y perfiles públicos",
+    "section": "",
+    "text": "📧 cristinaronquillo@mncn.csic.es\n🏢 Mi perfil en MNCN-CSIC\n🔗 Google Scholar\n🔗 GitHub\n💼 LinkedIn\n🔗 ORCID"
+  },
+  {
+    "objectID": "es/datos.html",
+    "href": "es/datos.html",
+    "title": "Científica de datos",
+    "section": "",
+    "text": "Gestiono el ciclo completo del dato de biodiversidad, desde su generación hasta su publicación en abierto, siguiendo los principios FAIR (localizable, accesible, interoperable y reutilizable)."
+  },
+  {
+    "objectID": "es/datos.html#qué-hago",
+    "href": "es/datos.html#qué-hago",
+    "title": "Científica de datos",
+    "section": "Qué hago",
+    "text": "Qué hago\n\nGestión del dato: centralización, homogeneización, metadatos, copias de seguridad y publicación en repositorios.\nCalidad y reutilización: compilación, limpieza y validación de datos de fuentes como GBIF.\nFormación: interoperabilidad y documentación para personal investigador y técnico."
+  },
+  {
+    "objectID": "es/datos.html#herramientas",
+    "href": "es/datos.html#herramientas",
+    "title": "Científica de datos",
+    "section": "Herramientas",
+    "text": "Herramientas\n\n\n\n\n\n\n\nÁrea\nTecnologías\n\n\n\n\nProgramación\nR (Shiny, Quarto, R Markdown, librerías), Python (Jupyter)\n\n\nDatos\nSQL (MySQL), Big Data (Cloudera)\n\n\nEspacial y visualización\nQGIS, ArcGIS, DIVA-GIS, Tableau\n\n\nControl de versiones\nGitHub"
+  },
+  {
+    "objectID": "es/datos.html#proyecto-destacado-occur",
+    "href": "es/datos.html#proyecto-destacado-occur",
+    "title": "Científica de datos",
+    "section": "Proyecto destacado: OCCUR",
+    "text": "Proyecto destacado: OCCUR\nAplicación Shiny que guía en la validación y filtrado de registros de presencia de especies. Artículo en Methods in Ecology and Evolution."
+  },
+  {
+    "objectID": "es/datos.html#ejemplos-de-datos-publicados-en-abierto",
+    "href": "es/datos.html#ejemplos-de-datos-publicados-en-abierto",
+    "title": "Científica de datos",
+    "section": "Ejemplos de datos publicados en abierto",
+    "text": "Ejemplos de datos publicados en abierto\nIberBryo: registros de musgos ibéricos.\ntempNorthBryo: musgos de la región templada del hemisferio norte."
+  },
+  {
+    "objectID": "es/index.html",
+    "href": "es/index.html",
+    "title": "Cristina Ronquillo",
+    "section": "",
+    "text": "Científica de datos en ecología · Doctora en Conservación de Recursos Naturales\n\n\n\n\n\nSoy ecóloga especializada en ecoinformática y ciencia de datos aplicada a la biodiversidad.\nTrabajo en el departamento de Biogeografía y Cambio Global en el Museo Nacional de Ciencias Naturales de Madrid (MNCN-CSIC) como ayudante de investigación desde 2018. Colaboro con múltiples equipos de investigación nacional (Universidad Autónoma de Madrid) e internacional (Universidad Nacional de México - UNAM, Federal University of Goiás - UFG, Federal University of Alagoas - UFAL).\nSoy co-coordinadora del Grupo Ecoinformática de la AEET.\n\n\n\n\n\nGestión del dato y aplicación de principios FAIR, flujos de trabajo en R, aplicaciones web y análisis espacial (sistemas de información geográfica).\n\n\n\nMacroecología, lagunas de conocimiento y patrones de biodiversidad.\nSesgos, calidad e incertidumbre en los registros de distribución de especies.\n\n\n\n\n\n\n\n2021 – actualidad: ayudante de investigación, (MNCN-CSIC).\n2022 – 2025: doctorado, (sobresaliente cum laude, URJC).\n2020 – 2021: ayudante de investigación, (Universidad de Alcalá y MNCN-CSIC).\n2018 – 2020: ayudante de investigación, (MNCN-CSIC).\n2018: analista de datos BIG DATA Cloudera.\n2013 – 2015: máster en Ecología, (UAM-UCM).\n2009 – 2013: grado en Biología, (URJC)."
+  },
+  {
+    "objectID": "es/investigacion.html",
+    "href": "es/investigacion.html",
+    "title": "Ayudante de Investigación - Ecoinformática",
+    "section": "",
+    "text": "Estudio cómo los sesgos, la calidad y la incertidumbre de los registros de especies condicionan lo que sabemos sobre sus patrones ecológicos y conocimiento.\nMe doctoré en Conservación de Recursos Naturales (URJC) desarrollando mi tesis titulada “Data management practices applied for species occurrence records and their impacts on ecological information representation” (Ver).\n17 artículos publicados en revistas indexadas · 19 contribuciones en congresos internacionales · 5 comunicaciones orales nacionales\nColaboro en tareas intensivas de trabajo de campo y experimentos en cámaras climáticas con briófitos y helechos.\nMis proyectos actuales:\n\nCreación y coordinación de IberBryo (Base de Datos de briófitos de la península Ibérica en colaboración con investigadores de la Sociedad Española de Briología y la Universidad Autónoma de Madrid).\nDesarrollo de un paquete de R que permita el análisis de la cobertura de información y sesgos de los registros de biodiversidad,\nTareas de armonización taxonómica a gran escala y desarrollo de métricas y validaciones para resolverlas."
+  },
+  {
+    "objectID": "es/investigacion.html#publicaciones-destacadas",
+    "href": "es/investigacion.html#publicaciones-destacadas",
+    "title": "Ayudante de Investigación - Ecoinformática",
+    "section": "Publicaciones destacadas",
+    "text": "Publicaciones destacadas\n\n\nRonquillo et al. (2026). Data curation on species occurrence records placed in unrecognized distributions shapes our understanding of plant bioclimatic niche. Biodiversity Informatics. Ver\nPertierra et al. (2025). Advances and shortfalls in knowledge of Antarctic terrestrial and freshwater biodiversity. Science. Ver\nRonquillo et al. (2024). OCCUR Shiny application. Methods in Ecology and Evolution. Ver\nRonquillo et al. (2023). Exploring the impact of data curation criteria on the observed geographical distribution of mosses. Ecology and Evolution. Ver\nMolina-Venegas et al. (2021). Maximum levels of global phylogenetic diversity efficiently capture plant services for humankind. Nature Ecology & Evolution. Ver"
+  },
+  {
+    "objectID": "es/investigacion.html#proyectos-en-los-que-he-participado",
+    "href": "es/investigacion.html#proyectos-en-los-que-he-participado",
+    "title": "Ayudante de Investigación - Ecoinformática",
+    "section": "Proyectos en los que he participado",
+    "text": "Proyectos en los que he participado\nBEECON: Disentangling the interplay between niche andcoexistence at biogeographical, evolutionary and ecological scales (PID2025-172007NB-C21).\nNICED: Integrating ecological, evolutionary and biogeographical perspectives on the interplay between niche, coexistence and distribution (PID2022-140985NB-C21).\nSCENIC: Escalando los efectos de las dinámicas de nicho e interacciones en las consecuencias ecológicas y evolutivas de la coexistencia (PID2019-106840GB-C21).\nUNITED: Unificando nichos, interacciones y distribuciones: Un entorno teórico común para dinámica de rangos geográficos y coexistencia local (CGL2016-78070-P).\nTAXON-TIME (H2020-MSCA-IF-2018).\nEtnobotánica, filogenias y macroecología (CM/JIN/2019-005)."
+  },
+  {
+    "objectID": "es/investigacion.html#docencia-y-divulgación",
+    "href": "es/investigacion.html#docencia-y-divulgación",
+    "title": "Ayudante de Investigación - Ecoinformática",
+    "section": "Docencia y divulgación",
+    "text": "Docencia y divulgación\n\n\nCreación e impartición de tres ediciones del taller de GBIF.ES ‘Mejora de la calidad de datos de biodiversidad: herramientas para el control de calidad de los datos, desde la captura hasta su publicación y su uso en el contexto de GBIF’(2024–2026).\nCurso ‘Introdución al análisis espacial en ciencias naturales’ del Gabinete de Formación del CSIC y tres ediciones de las jornadas de Biogeografía Informática del MNCN.\nCharla inaugural del Máster de Biodiversidad de la UAM (2025–26).\nCo-tutorías de estancias y prácticas.\nOrganización de las II Jornadas de Ecoinformática (Octubre 2026) del Grupo de Ecoinformática de la AEET.\nCurso píldora sobre análisis espacial de datos (Plataforma Temática Interdisciplinar PTI-CSIC Ciencia e Innovación Digital).\n19ª sesión del ciclo de seminarios del grupo Ecoinformática de la AEET (2025). ’OCCUR Shiny app: La importancia de establecer un flujo de trabajo apropiado para validar registros de presencia de especies’.\nMonitora de Educación Ambiental en Prácticas Aula de Educación Ambiental de la Concejalía de Medio Ambiente del Ayuntamiento de Pozuelo de Alarcón (Madrid, 2013).\n\n\n\nReconocimientos\nPremio a la mejor comunicación, IV Jornadas Científicas del MNCN (2020)."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Inicio",
+    "section": "",
+    "text": "Español · English"
+  }
+]
