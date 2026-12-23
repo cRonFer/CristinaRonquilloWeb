@@ -4,6 +4,8 @@ project:
 
 website:
   title: "C. Ronquillo"
+  site-url: "https://cRonFer.github.io/CristinaRonquilloWeb/"
+
   navbar:
     left:
       - href: index.qmd
