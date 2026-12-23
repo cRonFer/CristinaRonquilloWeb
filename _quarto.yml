@@ -19,8 +19,13 @@ lang: es
 
 format:
   html:
+    fontawesome: true
     theme:
-      light: flatly
-      dark: darkly
+      light: 
+      - flatly
+      - styles-light.scss
+      dark: 
+      - darkly
+      - styles-dark.scss
     toc: true
     code-fold: true

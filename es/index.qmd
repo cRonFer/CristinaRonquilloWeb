@@ -36,12 +36,18 @@ Sesgos, calidad e incertidumbre en los registros de distribución de especies.
 ::: {.g-col-12 .g-col-md-4}
 ## Trayectoria
 
-- **2021 – actualidad:** ayudante de investigación, (MNCN-CSIC).
-- **2022 – 2025:** doctorado, (sobresaliente *cum laude,* URJC).
-- **2020 – 2021:** ayudante de investigación, (Universidad de Alcalá y MNCN-CSIC).
-- **2018 – 2020:** ayudante de investigación, (MNCN-CSIC).
-- **2018:** analista de datos BIG DATA Cloudera.
-- **2013 – 2015:** máster en Ecología, (UAM-UCM).
-- **2009 – 2013:** grado en Biología, (URJC).
+**2021 – actualidad:** ayudante de investigación, (MNCN-CSIC).
+
+**2022 – 2025:** doctorado, (sobresaliente *cum laude,* URJC).
+
+**2020 – 2021:** ayudante de investigación, (Universidad de Alcalá y MNCN-CSIC).
+
+**2018 – 2020:** ayudante de investigación, (MNCN-CSIC).
+
+**2018:** analista de datos BIG DATA Cloudera.
+
+**2013 – 2015:** máster en Ecología, (UAM-UCM).
+
+**2009 – 2013:** grado en Biología, (URJC).
 :::
 ::::::

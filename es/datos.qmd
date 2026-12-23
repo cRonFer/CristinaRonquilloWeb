@@ -13,7 +13,7 @@ Gestiono el ciclo completo del dato de biodiversidad, desde su generación hasta
 ## Herramientas
 
 | Área | Tecnologías |
-|:---|:---|
+|:-----------------------------------|:-----------------------------------|
 | Programación | R (Shiny, Quarto, R Markdown, librerías), Python (Jupyter) |
 | Datos | SQL (MySQL), Big Data (Cloudera) |
 | Espacial y visualización | QGIS, ArcGIS, DIVA-GIS, Tableau |
@@ -25,6 +25,6 @@ Aplicación Shiny que guía en la validación y filtrado de registros de presenc
 
 ## Ejemplos de datos publicados en abierto
 
-- [IberBryo](https://doi.org/10.20350/digitalCSIC/12494): registros de musgos ibéricos.
+[IberBryo](https://doi.org/10.20350/digitalCSIC/12494): registros de musgos ibéricos.
 
-- [tempNorthBryo](https://doi.org/10.20350/digitalCSIC/14794): musgos de la región templada del hemisferio norte.
+[tempNorthBryo](https://doi.org/10.20350/digitalCSIC/14794): musgos de la región templada del hemisferio norte.
