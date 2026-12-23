@@ -13,7 +13,7 @@ Gestiono el ciclo completo del dato de biodiversidad, desde su generación hasta
 ## Herramientas
 
 | Área | Tecnologías |
-|:-----------------------------------|:-----------------------------------|
+|:---|:---|
 | Programación | R (Shiny, Quarto, R Markdown, librerías), Python (Jupyter) |
 | Datos | SQL (MySQL), Big Data (Cloudera) |
 | Espacial y visualización | QGIS, ArcGIS, DIVA-GIS, Tableau |

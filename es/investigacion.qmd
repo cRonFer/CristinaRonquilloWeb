@@ -20,28 +20,31 @@ Colaboro en tareas intensivas de trabajo de campo y experimentos en cámaras cli
 
 ## Publicaciones destacadas
 
+::: iconos
 - Ronquillo et al. (2026). Data curation on species occurrence records placed in unrecognized distributions shapes our understanding of plant bioclimatic niche. *Biodiversity Informatics*. [Ver](https://doi.org/10.17161/bi.v20i2.24925)
 - Pertierra et al. (2025). Advances and shortfalls in knowledge of Antarctic terrestrial and freshwater biodiversity. *Science*. [Ver](https://doi.org/10.1126/science.adk2118)
 - Ronquillo et al. (2024). OCCUR Shiny application. *Methods in Ecology and Evolution*. [Ver](https://doi.org/10.1111/2041-210X.14271)
 - Ronquillo et al. (2023). Exploring the impact of data curation criteria on the observed geographical distribution of mosses. *Ecology and Evolution*. [Ver](https://doi.org/10.1002/ece3.10786)
 - Molina-Venegas et al. (2021). Maximum levels of global phylogenetic diversity efficiently capture plant services for humankind. *Nature Ecology & Evolution*. [Ver](https://doi.org/10.1038/s41559-021-01414-2)
+:::
 
 ## Proyectos en los que he participado
 
-- **BEECON:** *Disentangling the interplay between niche andcoexistence at biogeographical, evolutionary and ecological scales* (PID2025-172007NB-C21).
+**BEECON:** *Disentangling the interplay between niche andcoexistence at biogeographical, evolutionary and ecological scales* (PID2025-172007NB-C21).
 
-- **NICED:** *Integrating ecological, evolutionary and biogeographical perspectives on the interplay between niche, coexistence and distribution* (PID2022-140985NB-C21).
+**NICED:** *Integrating ecological, evolutionary and biogeographical perspectives on the interplay between niche, coexistence and distribution* (PID2022-140985NB-C21).
 
-- **SCENIC:** *Escalando los efectos de las dinámicas de nicho e interacciones en las consecuencias ecológicas y evolutivas de la coexistencia* (PID2019-106840GB-C21).
+**SCENIC:** *Escalando los efectos de las dinámicas de nicho e interacciones en las consecuencias ecológicas y evolutivas de la coexistencia* (PID2019-106840GB-C21).
 
-- **UNITED:** *Unificando nichos, interacciones y distribuciones: Un entorno teórico común para dinámica de rangos geográficos y coexistencia local* (CGL2016-78070-P).
+**UNITED:** *Unificando nichos, interacciones y distribuciones: Un entorno teórico común para dinámica de rangos geográficos y coexistencia local* (CGL2016-78070-P).
 
-- **TAXON-TIME (**H2020-MSCA-IF-2018).
+**TAXON-TIME (**H2020-MSCA-IF-2018).
 
-- **Etnobotánica, filogenias y macroecología (**CM/JIN/2019-005).
+**Etnobotánica, filogenias y macroecología (**CM/JIN/2019-005).
 
 ## Docencia y divulgación
 
+::: iconos
 - Creación e impartición de tres ediciones del [**taller de GBIF.ES**](https://gbif.es/talleres/iii-taller-gbif-es-de-mejora-de-calidad-de-datos-de-biodiversidad/) *'Mejora de la calidad de datos de biodiversidad: herramientas para el control de calidad de los datos, desde la captura hasta su publicación y su uso en el contexto de GBIF'*(2024–2026).
 - Curso 'Introdución al análisis espacial en ciencias naturales' del Gabinete de Formación del CSIC y tres ediciones de las jornadas de Biogeografía Informática del MNCN.
 - Charla inaugural del Máster de Biodiversidad de la UAM (2025–26).
@@ -50,6 +53,7 @@ Colaboro en tareas intensivas de trabajo de campo y experimentos en cámaras cli
 - [**Curso píldora**](http://doi.org/10.20350/DIGITALCSIC/17033) sobre análisis espacial de datos (Plataforma Temática Interdisciplinar PTI-CSIC Ciencia e Innovación Digital).
 - **19ª** sesión del ciclo de **seminarios del grupo Ecoinformática de la AEET** (2025)**. ‘***OCCUR Shiny app: La importancia de establecer un flujo de trabajo apropiado para validar registros de presencia de especies’.*
 - **Monitora de Educación Ambiental** en Prácticas Aula de Educación Ambiental de la Concejalía de Medio Ambiente del Ayuntamiento de Pozuelo de Alarcón (Madrid, 2013).
+:::
 
 ### Reconocimientos
 

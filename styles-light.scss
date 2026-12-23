@@ -39,14 +39,14 @@ $font-family-sans-serif: "Inter", system-ui, sans-serif;
 .perfil--inv   { background: linear-gradient(135deg, #8B636C, #8B3A3A); }
 
 /* Listas con iconos en lugar de puntos */
-ul.iconos {
+.iconos ul {
   list-style: none;
   padding-left: 1.4em;
 }
-ul.iconos li {
+.iconos ul li {
   position: relative;
 }
-ul.iconos li::before {
+.iconos ul li::before {
   content: "\f00c";
   font-family: "Font Awesome 6 Free";
   font-weight: 900;
