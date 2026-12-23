@@ -8,46 +8,40 @@ page-layout: full
 ::: {.g-col-12 .g-col-md-4}
 **Científica de datos en ecología · Doctora en Conservación de Recursos Naturales**
 
-![](images/yo.jpg){width="50%"}
+![](images/yo.jpg){fig-align="center" width="50%"}
 
-Soy **ecóloga** enfocada en la ecoinformática y la ciencia de datos aplicada a la biodiversidad. También desarrollo trabajos centrados en los Sistemas de Información Geográfica.
+Soy **ecóloga** especializada en ecoinformática y ciencia de datos aplicada a la biodiversidad.
 
-Trabajo en el departamento de **Biogeografía y Cambio Global** en el **MNCN-CSIC** como ayudante de investigación desde 2018 colaborando con múltiples equipos de investigación nacional (Universidad Autónoma de Madrid) e internacionalmente (Universidad Nacional de México - UNAM, Federal University of Goiás - UFG, Federal University of Alagoas - UFAL).
+Trabajo en el departamento de **Biogeografía y Cambio Global** en el Museo Nacional de Ciencias Naturales de Madrid (**MNCN-CSIC)** como ayudante de investigación desde 2018. Colaboro con múltiples equipos de investigación nacional (Universidad Autónoma de Madrid) e internacional (Universidad Nacional de México - UNAM, Federal University of Goiás - UFG, Federal University of Alagoas - UFAL).
 
 Soy co-coordinadora del [Grupo Ecoinformática de la AEET](https://www.aeet.org/es/gruposdetrabajo/ecoinformatica.html).
 :::
 
 ::: {.g-col-12 .g-col-md-4}
-## Mis dos perfiles
+## Mis perfiles
 
-### Científica de datos
+### Científica de datos [Ver](datos.qmd){.btn .btn-primary}
 
-Gestión FAIR, flujos de trabajo en R, aplicaciones web y análisis espacial.
+Gestión del dato y aplicación de principios FAIR, flujos de trabajo en R, aplicaciones web y análisis espacial (sistemas de información geográfica).
 
-[Ver perfil](datos.qmd){.btn .btn-primary}
+### Personal de investigación [Ver](investigacion.qmd){.btn .btn-primary}
 
-### Personal de investigación
-
-Macroecología y patrones de biodiversidad.
+Macroecología, lagunas de conocimiento y patrones de biodiversidad.
 
 Sesgos, calidad e incertidumbre en los registros de distribución de especies.
 
-[Ver perfil](investigacion.qmd){.btn .btn-primary}
-
-### Contacto y perfiles
-
-[Ver](contacto.qmd){.btn .btn-primary}
+### Contacto y perfiles [Ver](contacto.qmd){.btn .btn-primary}
 :::
 
 ::: {.g-col-12 .g-col-md-4}
 ## Trayectoria
 
-- **2021 – actualidad:** ayudante de investigación, MNCN-CSIC
-- **2022 – 2025:** doctorado, URJC (sobresaliente *cum laude*)
-- **2020 – 2021:** ayudante de investigación, Universidad de Alcalá y MNCN-CSIC
-- **2018 – 2020:** ayudante de investigación, MNCN-CSIC (proyecto UNITED)
-- **2018:** analista de datos BIG DATA Cloudera
-- **2013 – 2015:** máster en Ecología, UAM-UCM
-- **2009 – 2013:** grado en Biología, URJC
+- **2021 – actualidad:** ayudante de investigación, (MNCN-CSIC).
+- **2022 – 2025:** doctorado, (sobresaliente *cum laude,* URJC).
+- **2020 – 2021:** ayudante de investigación, (Universidad de Alcalá y MNCN-CSIC).
+- **2018 – 2020:** ayudante de investigación, (MNCN-CSIC).
+- **2018:** analista de datos BIG DATA Cloudera.
+- **2013 – 2015:** máster en Ecología, (UAM-UCM).
+- **2009 – 2013:** grado en Biología, (URJC).
 :::
 ::::::
